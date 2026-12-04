@@ -1,8 +1,7 @@
 {
   "service": "k2",
-  "candidate_repository": "Query-farm/vgi-cloudflare-k2",
+  "repository": "Query-farm/vgi-cloudflare-k2",
   "bin": "vgi-cloudflare-k2-worker",
   "entry": "src/entries/k2.ts",
-  "version": "0.1.0",
-  "published": false
+  "version": "0.1.0"
 }
