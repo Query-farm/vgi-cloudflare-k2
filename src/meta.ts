@@ -1,7 +1,7 @@
 /** Shared discovery metadata for the Cloudflare data-plane workers. */
 export { column, objectTags } from "./example_meta.ts";
 export const CATALOG_NAME = "cloudflare_services";
-export const VERSION = "0.1.0";
+export const VERSION = "0.1.1";
 // Repository identity for this fixed-service release.
 export const SOURCE_URL = "https://github.com/Query-farm/vgi-cloudflare-k2";
 export const CATALOG_COMMENT =

@@ -3,5 +3,5 @@
   "repository": "Query-farm/vgi-cloudflare-k2",
   "bin": "vgi-cloudflare-k2-worker",
   "entry": "src/entries/k2.ts",
-  "version": "0.1.0"
+  "version": "0.1.1"
 }
