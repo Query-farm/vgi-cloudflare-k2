@@ -7,7 +7,7 @@ This repository builds one fixed service, `k2`, from the shared Cloudflare conne
 `bun install --frozen-lockfile` installs the build dependencies. Run `bin/vgi-cloudflare-k2-worker` for stdio, or append `--http --host 127.0.0.1 --port 8000` for HTTP.
 
 ```sql
-ATTACH 'cloudflare_services' (TYPE vgi, LOCATION 'github-auto://Query-farm/vgi-cloudflare-k2@v0.1.0');
+ATTACH 'cloudflare_services' (TYPE vgi, LOCATION 'github-auto://Query-farm/vgi-cloudflare-k2@v0.1.2');
 CREATE SECRET cloudflare_data (TYPE cloudflare_services, api_token 'your-token', account_id 'your-account-id');
 ```
 

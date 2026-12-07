@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2 (2026-12-07)
+
+- The repository root now carries this service's own agent task grader (`profiles/k2/vgi-agent-tests.yaml`) and `vgi-lint.toml` attaches `bin/vgi-cloudflare-k2-worker`. The combined files named tasks from all eleven services, so lint and release verification against this worker's own binary failed.
+
 ## 0.1.1 (2026-12-06)
 
 - Dependency updates:
